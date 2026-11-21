@@ -11,9 +11,9 @@
   </tr>
   <tr>
     <td colspan="2">
-      <strong><span style="font-size: 28px;">¥499</span></strong><br>
+      <strong><span style="font-size: 28px;">¥898</span></strong><br>
       / 年
-      <p>少走弯路，少花时间，把精力留给你的应用安全快速的集成微信能力!</p>
+      <p>少走弯路，少花时间，把精力留给你的应用安全、快速的集成微信能力!</p>
       <hr>
       <ul>
         <li>社区版：核心能力开源，免费使用</li>
